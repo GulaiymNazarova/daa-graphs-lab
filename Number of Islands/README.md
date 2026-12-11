@@ -1,5 +1,5 @@
 # Number of Islands 
-1) [Link Text](https://leetcode.com/problems/number-of-islands/)
+1) [Leetcode Task](https://leetcode.com/problems/number-of-islands/)
 2) In this task we need to count every seperate ground in given grid.
 Vertices are the chars in grid[m][n] and the edges are found by checking horizontal and vertical neighbors chars if there any '1' then there is edge
 3) I have chose dfs because we need to count only one time when we found any ground and with dfs we can check neighbors without counting every ground 
