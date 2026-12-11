@@ -3,7 +3,7 @@
 2) In this task we need to count every seperate ground in given grid.
 Vertices are the chars in grid[m][n] and the edges are found by checking horizontal and vertical neighbors chars if there any '1' then there is edge
 3) I have chose dfs because we need to count only one time when we found any ground and with dfs we can check neighbors without counting every ground 
-4) ![tracing1.png](../photos/tracing1.png)
+4) ![tracing1.jpg](../photos/tracing1.jpg)
 5) There is every possible income and apropriate outcome in code. As you asked I added test for empty grid or all water 
 if (grid == null || grid.length == 0) return 0;
 also counter counts only one time when it meets '1' other neighbors are checked and marked but not count, because it is counted as one whole ground.Also there is a test for keys when given indexes are in the edge of grid, so when testing, if neighbor's index is gonna be less than 0 or bigger than grid.length then code just returns.
