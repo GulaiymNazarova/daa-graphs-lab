@@ -14,5 +14,6 @@ also counter counts only one time when it meets '1' other neighbors are checked 
                         0 0 0 0  code is gonna check every index[i][j], there is no '1', so it will not count and return 0.
    assume that grid is empty
                        null then, if (grid == null || grid.length == 0) return 0;
-8) ![leetcode1task.png](photos/leetcode1task.png "Leetcode evidence").
+8) ![leetcode1task.png](../photos/leetcode1task.png)
+
    [Link Text](googledisk)
