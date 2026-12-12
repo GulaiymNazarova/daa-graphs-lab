@@ -17,4 +17,4 @@ also counter counts only one time when it meets '1' other neighbors are checked 
                        null then, if (grid == null || grid.length == 0) return 0;
 9) ![leetcode1task.png](../photos/leetcode1task.png)
 
-   [Link Text](googledisk)
+   [Video 1](https://drive.google.com/drive/folders/1cIUgijEG_OMer0lD94Oi-FaNvHHWeCjP?usp=sharing)
