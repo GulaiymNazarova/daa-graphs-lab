@@ -19,6 +19,6 @@ numCourses = 3 [ [1,0], [2,1], [0,2] ] hidden cycle 0 to 1 to 2 back to 0 false
 numCourses = 2 [ [0,0] ] course requires itself self loop cycle false
 
 numCourses = 4 [] no prerequisites at all everything is safe true
-8)  ![leetcode3task.png](../photos/leetcode3task (2).png)
+8)  ![leetcode3task(2).png](../photos/leetcode3task(2).png)
 
    [Video 3](https://drive.google.com/drive/folders/13kaH4MbTqP-roR6-1oXtrd1ktaRowcE_?usp=sharing)
